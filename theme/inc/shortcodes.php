@@ -20,8 +20,14 @@ function orsoline_current_slug()
     return $id ? get_post_field('post_name', $id) : '';
 }
 
+/** Le sette tappe della storia: usate dal menu laterale e dalla linea sul banner di Chi Siamo. */
+function orsoline_chi_tappe()
+{
+    return [['1575', 'Parma', 'cs-1575'], ['1591', 'Maddalena Molinari', 'cs-1591'], ['1623', 'Vittoria Masi', 'cs-1623'], ['1898', 'Madre Zileri dal Verme', 'cs-1898'], ['1926', 'La prima missione in Cina', 'cs-1926'], ['1884', 'Milano', 'cs-1884'], ['1987', 'Nuovo Collegio Universitario', 'cs-1987']];
+}
+
 add_shortcode('orsoline_chi_indice', function () {
-    $tl = [['1575', 'Parma', 'cs-1575'], ['1591', 'Maddalena Molinari', 'cs-1591'], ['1623', 'Vittoria Masi', 'cs-1623'], ['1898', 'Madre Zileri dal Verme', 'cs-1898'], ['1926', 'La prima missione in Cina', 'cs-1926'], ['1884', 'Milano', 'cs-1884'], ['1987', 'Nuovo Collegio Universitario', 'cs-1987']];
+    $tl = orsoline_chi_tappe();
     ob_start(); ?>
 <nav aria-label="In questa pagina">
   <div style="font:500 11px 'Geist Mono',monospace;letter-spacing:.12em;text-transform:uppercase;color:#86737a;margin-bottom:16px">In questa pagina</div>
@@ -35,6 +41,21 @@ add_shortcode('orsoline_chi_indice', function () {
     </a>
     <?php endforeach; ?>
   </div>
+</nav>
+    <?php
+    return ob_get_clean();
+});
+
+add_shortcode('orsoline_chi_linea', function () {
+    ob_start(); ?>
+<nav class="chi-linea" aria-label="Le tappe della storia">
+  <?php foreach (orsoline_chi_tappe() as [$y, $t, $id]) : ?>
+  <a class="chi-linea__tappa" href="#<?php echo $id; ?>" data-jump aria-label="<?php echo esc_attr($y . ' ' . $t); ?>">
+    <span class="chi-linea__punto"></span>
+    <span class="chi-linea__anno"><?php echo $y; ?></span>
+    <span class="chi-linea__nome"><?php echo esc_html($t); ?></span>
+  </a>
+  <?php endforeach; ?>
 </nav>
     <?php
     return ob_get_clean();

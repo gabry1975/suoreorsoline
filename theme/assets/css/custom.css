@@ -67,3 +67,16 @@
 @media (max-width:480px){.elementor .o-galleria .gallery{grid-template-columns:1fr}}
 /* Galleria con poche foto: due colonne (classe aggiuntiva o-galleria-2). */
 @media (min-width:481px){.elementor .o-galleria-2 .gallery{grid-template-columns:repeat(2,minmax(0,1fr))}}
+
+/* Chi Siamo: linea storica cliccabile sul banner (shortcode orsoline_chi_linea). */
+.elementor .e-con.o-712450{position:relative!important}
+.elementor .o-chi-linea{position:absolute!important;left:40px;right:40px;top:34px;margin:0!important;width:auto!important}
+.chi-linea{position:relative;display:grid;grid-template-columns:repeat(7,minmax(0,1fr))}
+.chi-linea::before{content:"";position:absolute;left:calc(100%/14);right:calc(100%/14);top:9px;border-top:3px dotted rgba(176,74,90,.55)}
+.chi-linea__tappa{position:relative;display:flex;flex-direction:column;align-items:center;text-align:center;gap:6px;padding:0 6px;text-decoration:none;color:#5a4850}
+.chi-linea__punto{width:20px;height:20px;border-radius:50%;background:#fff;border:4px solid #b04a5a;box-sizing:border-box;transition:background .2s,transform .2s}
+.chi-linea__tappa:hover .chi-linea__punto,.chi-linea__tappa:focus-visible .chi-linea__punto{background:#b04a5a;transform:scale(1.25)}
+.chi-linea__anno{font:500 13px 'Geist Mono',monospace;color:#b04a5a}
+.chi-linea__nome{font-size:13px;line-height:1.3;font-weight:500}
+.chi-linea__tappa:hover .chi-linea__nome{color:#2a1a22}
+@media (max-width:900px){.elementor .o-chi-linea{left:14px;right:14px;top:22px}.chi-linea__nome{display:none}.chi-linea__anno{font-size:10px}.chi-linea__tappa{padding:0 1px}}

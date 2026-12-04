@@ -80,3 +80,7 @@
 .chi-linea__nome{font-size:13px;line-height:1.3;font-weight:500}
 .chi-linea__tappa:hover .chi-linea__nome{color:#2a1a22}
 @media (max-width:900px){.elementor .o-chi-linea{left:14px;right:14px;top:22px}.chi-linea__nome{display:none}.chi-linea__anno{font-size:10px}.chi-linea__tappa{padding:0 1px}}
+/* Chi Siamo, "a Milano": facciata + scala con i gerani affiancate, scala intera (foto verticale, altezza uguale alla facciata). */
+@media (min-width:901px){.elementor .e-con.o-chi-duo{grid-template-columns:minmax(0,1.93fr) minmax(0,1fr)!important;align-items:stretch!important}}
+.elementor .e-con.o-chi-gerani{border-radius:20px!important;min-height:0!important;background-size:cover!important;background-position:center!important}
+@media (max-width:900px){.elementor .e-con.o-chi-gerani{aspect-ratio:3/4!important}}

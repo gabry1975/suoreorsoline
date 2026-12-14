@@ -88,3 +88,5 @@
 .elementor .e-con.o-712450{background-position:center 45%!important;overflow:hidden}
 .elementor .e-con.o-712450::before{content:"";position:absolute;left:0;right:0;top:0;height:170px;background:linear-gradient(180deg,rgba(255,255,255,.92) 0,rgba(255,255,255,.7) 90px,rgba(255,255,255,0) 100%);z-index:0;pointer-events:none}
 .elementor .o-chi-linea{z-index:1}
+/* Cappella: paragrafo della S. Messa staccato e evidenziato. */
+.elementor .o-56942f p.o-messa{margin:28px 0 0!important;padding:20px 24px!important;background:#f8e7e6;border-left:4px solid #b04a5a;border-radius:0 16px 16px 0;color:#2a1a22;font-weight:500}

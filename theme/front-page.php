@@ -180,7 +180,7 @@ get_header();
           <div style="padding:16px 18px 18px;display:flex;flex-direction:column;gap:20px">
             <div>
               <h2 style="font-family:'Funnel Display',sans-serif;font-weight:600;font-size:34px;letter-spacing:-.025em;line-height:1.05;margin:0 0 10px;color:#2a1a22">Visita guidata</h2>
-              <p style="margin:0;font-size:17px;color:#5a4850">E’ sempre gradita una vostra visita al Collegio previo appuntamento.</p>
+              <p style="margin:0;font-size:17px;color:#5a4850">Visita sempre gradita, previo appuntamento</p>
             </div>
             <div style="display:flex;gap:8px;flex-wrap:wrap">
               <a href="tel:026688999" style="background:#b04a5a;color:#fff;padding:12px 20px;border-radius:999px;font-weight:600;font-size:15px;text-decoration:none;white-space:nowrap">02/6688999</a>

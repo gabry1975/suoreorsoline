@@ -90,3 +90,16 @@
 .elementor .o-chi-linea{z-index:1}
 /* Cappella: paragrafo della S. Messa staccato e evidenziato. */
 .elementor .o-56942f p.o-messa{margin:28px 0 0!important;padding:20px 24px!important;background:#f8e7e6;border-left:4px solid #b04a5a;border-radius:0 16px 16px 0;color:#2a1a22;font-weight:500}
+/* Foresteria: colonna sinistra con i due paragrafi uno sotto l'altro; a destra restano le Note per l'Ospitalità. */
+.elementor .e-con.o-fore-sx{display:flex!important;flex-direction:column!important;gap:18px!important}
+/* Eventi: sezione "Le nostre laureate" (due foto affiancate e didascalia). */
+.elementor .e-con.o-laureate{display:flex!important;flex-direction:column!important;gap:24px!important;margin:24px 0 40px!important;padding:0!important}
+.elementor .o-laureate .o-laureate-titolo .elementor-heading-title{font-family:'Funnel Display',sans-serif;font-weight:600;font-size:clamp(32px,3.4vw,44px);line-height:1.05;letter-spacing:-.03em;color:#2a1a22;margin:0}
+.elementor .o-laureate .o-laureate-titolo .o-accent{font-weight:300;color:#b04a5a}
+.elementor .e-con.o-laureate-foto{display:grid!important;grid-template-columns:minmax(0,1fr) minmax(0,1fr)!important;gap:16px!important;padding:0!important}
+.elementor .o-laureate-foto .elementor-widget-image{margin:0!important}
+.elementor .o-laureate-foto img{width:100%!important;height:100%;aspect-ratio:4/5;object-fit:cover;object-position:50% 28%;border-radius:20px;display:block}
+.elementor .o-laureate .o-laureate-dida{font-size:20px;line-height:1.4;color:#3a2a31;text-align:center}
+.elementor .o-laureate .o-laureate-dida p{margin:0}
+.elementor .o-laureate .o-laureate-dida strong{font-family:'Funnel Display',sans-serif;font-weight:600;font-size:26px;color:#b04a5a;display:block;letter-spacing:-.01em}
+@media (max-width:600px){.elementor .e-con.o-laureate-foto{grid-template-columns:1fr!important}}

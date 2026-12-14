@@ -84,3 +84,7 @@
 @media (min-width:901px){.elementor .e-con.o-chi-duo{grid-template-columns:minmax(0,1.93fr) minmax(0,1fr)!important;align-items:stretch!important}}
 .elementor .e-con.o-chi-gerani{border-radius:20px!important;min-height:0!important;background-size:cover!important;background-position:center!important}
 @media (max-width:900px){.elementor .e-con.o-chi-gerani{aspect-ratio:3/4!important}}
+/* Chi Siamo, banner: foto storica del giardino al posto delle arcate; velo chiaro in alto per leggere la linea storica. */
+.elementor .e-con.o-712450{background-position:center 45%!important;overflow:hidden}
+.elementor .e-con.o-712450::before{content:"";position:absolute;left:0;right:0;top:0;height:170px;background:linear-gradient(180deg,rgba(255,255,255,.92) 0,rgba(255,255,255,.7) 90px,rgba(255,255,255,0) 100%);z-index:0;pointer-events:none}
+.elementor .o-chi-linea{z-index:1}
